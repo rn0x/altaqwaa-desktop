@@ -17,6 +17,7 @@ const QUICK = [
     { to: '/adhkar', label: 'الأذكار', icon: Hand, color: 'var(--accent)', bg: 'var(--accent-soft)' },
     { to: '/reciters', label: 'القراء', icon: Mic2, color: 'var(--accent)', bg: 'var(--accent-soft)' },
     { to: '/quran-cards', label: 'بطاقات القرآن', icon: CreditCard, color: 'var(--gold)', bg: 'var(--gold-soft)' },
+    { to: '/alfiyya', label: 'النحو والصرف', icon: BookOpenText, color: 'var(--gold)', bg: 'var(--gold-soft)' },
     { to: '/radio', label: 'الراديو', icon: Radio, color: 'var(--gold)', bg: 'var(--gold-soft)' },
     { to: '/hisn', label: 'حصن المسلم', icon: ShieldCheck, color: 'var(--gold)', bg: 'var(--gold-soft)' },
     { to: '/prayer', label: 'أوقات الصلاة', icon: Clock, color: '#3b82f6', bg: 'rgba(37,99,235,.1)' },

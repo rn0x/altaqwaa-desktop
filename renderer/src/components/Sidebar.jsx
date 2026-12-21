@@ -35,6 +35,7 @@ const SECTIONS = [
             { to: '/fatwas', label: 'الفتاوى', icon: BookOpen },
             { to: '/history', label: 'التاريخ الإسلامي', icon: Landmark },
             { to: '/questions', label: 'أسئلة إسلامية', icon: BrainCircuit },
+            { to: '/alfiyya', label: 'النحو والصرف', icon: BookOpenText },
         ],
     },
     {

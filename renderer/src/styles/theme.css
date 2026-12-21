@@ -5,34 +5,34 @@
 
 @font-face {
     font-family: "Quran Uthmani";
-    src: url("../fonts/Quran.ttf") format("truetype");
+    src: url("../../public/fonts/Quran.ttf") format("truetype");
     font-display: swap;
 }
 
 @font-face {
     font-family: "Quran Uthmani";
-    src: url("../fonts/Quran_Bold.ttf") format("truetype");
+    src: url("../../public/fonts/Quran_Bold.ttf") format("truetype");
     font-weight: 700;
     font-display: swap;
 }
 
 @font-face {
     font-family: "Vazirmatn";
-    src: url("../fonts/Vazirmatn-Regular.ttf") format("truetype");
+    src: url("../../public/fonts/Vazirmatn-Regular.ttf") format("truetype");
     font-weight: 400;
     font-display: swap;
 }
 
 @font-face {
     font-family: "Vazirmatn";
-    src: url("../fonts/Vazirmatn-Medium.ttf") format("truetype");
+    src: url("../../public/fonts/Vazirmatn-Medium.ttf") format("truetype");
     font-weight: 500;
     font-display: swap;
 }
 
 @font-face {
     font-family: "Vazirmatn";
-    src: url("../fonts/Vazirmatn-Bold.ttf") format("truetype");
+    src: url("../../public/fonts/Vazirmatn-Bold.ttf") format("truetype");
     font-weight: 700;
     font-display: swap;
 }
