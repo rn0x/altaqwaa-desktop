@@ -1,0 +1,89 @@
+.alf-page { --alf-line: 1px solid var(--border); }
+.alf-hero { display: flex; align-items: center; gap: 16px; padding: 22px; margin-bottom: 22px; background: linear-gradient(120deg, var(--surface), var(--accent-soft)); }
+.alf-hero-icon { display: grid; place-items: center; flex: 0 0 58px; height: 58px; border-radius: var(--r-lg); color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border); }
+.alf-hero-text { flex: 1; }
+.alf-hero h1 { font-size: var(--font-2xl); line-height: 1.6; }
+.alf-hero p, .alf-muted { color: var(--text-2); line-height: 1.8; }
+.alf-kicker { color: var(--accent); font-size: var(--font-sm); font-weight: 700; display: flex; align-items: center; gap: 7px; }
+.alf-progress { min-width: 110px; display: grid; gap: 4px; color: var(--text-2); font-size: var(--font-sm); }
+.alf-progress strong { color: var(--text); font-size: var(--font-lg); }
+.alf-progress-track { height: 6px; border-radius: 8px; background: var(--surface-3); overflow: hidden; }
+.alf-progress-track i { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
+.alf-layout { display: grid; grid-template-columns: minmax(200px, 250px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.alf-index { padding: 15px; min-width: 0; }
+.alf-index h2, .alf-heading, .alf-reader-tools, .alf-reader-nav, .alf-tools { display: flex; align-items: center; gap: 9px; }
+.alf-index h2 { font-size: var(--font-lg); margin-bottom: 14px; }
+.alf-search { display: flex; align-items: center; gap: 8px; padding: 9px 10px; border: var(--alf-line); border-radius: var(--r-md); background: var(--surface-2); color: var(--text-2); }
+.alf-search input { min-width: 0; width: 100%; border: 0; outline: 0; background: transparent; color: var(--text); font: inherit; }
+.alf-search:focus-within { border-color: var(--accent); }
+.alf-index select { margin-top: 9px; width: 100%; padding: 8px; border: var(--alf-line); border-radius: var(--r-sm); background: var(--surface-2); color: var(--text); font: inherit; }
+.alf-filters { display: flex; flex-wrap: wrap; gap: 5px; margin: 12px 0; }
+.alf-filters .chip { font-size: var(--font-xs); padding: 4px 9px; }
+.alf-chapters { display: grid; gap: 3px; max-height: 520px; overflow-y: auto; }
+.alf-chapter, .alf-text-list button, .alf-search-results button { font: inherit; color: var(--text); background: transparent; border: 1px solid transparent; cursor: pointer; text-align: start; }
+.alf-chapter { display: flex; gap: 9px; align-items: center; padding: 8px; border-radius: var(--r-sm); }
+.alf-chapter > span:nth-child(2) { flex: 1; }
+.alf-chapter small { display: block; color: var(--text-2); font-size: var(--font-xs); margin-top: 2px; }
+.alf-chapter-num { color: var(--text-2); font-size: var(--font-xs); }
+.alf-chapter:hover, .alf-text-list button:hover, .alf-search-results button:hover { background: var(--surface-2); }
+.alf-chapter.selected, .alf-text-list button.selected { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+.alf-index-chapter { min-width: 0; }
+.alf-group-index { display: grid; gap: 3px; margin: 2px 7px 9px 0; padding: 4px 10px 5px 0; border-right: 1px solid var(--accent-border); }
+.alf-group-link { display: flex; align-items: flex-start; gap: 9px; width: 100%; padding: 8px; border: 1px solid transparent; border-radius: var(--r-sm); background: transparent; color: var(--text-2); text-align: start; font: inherit; cursor: pointer; line-height: 1.65; }
+.alf-group-link > span:first-child { min-width: 20px; color: var(--muted); font-size: var(--font-xs); }
+.alf-group-link > span:last-child { flex: 1; font-size: var(--font-sm); }
+.alf-group-link small { display: block; color: var(--muted); font-size: var(--font-xs); }
+.alf-group-link:hover { background: var(--surface-2); color: var(--text); }
+.alf-group-link.selected { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+.alf-group-link.selected > span:first-child { color: var(--accent); }
+.alf-done { color: var(--success); }
+.alf-search-results { display: grid; gap: 5px; border-top: var(--alf-line); margin-top: 12px; padding-top: 12px; }
+.alf-search-results button { padding: 8px; border-radius: var(--r-sm); font-size: var(--font-sm); line-height: 1.8; }
+.alf-workspace { min-width: 0; }
+.alf-heading { justify-content: space-between; margin: 2px 0 12px; flex-wrap: wrap; }
+.alf-heading h2 { font-size: var(--font-2xl); line-height: 1.6; }
+.alf-group-breadcrumb { color: var(--text-2); font-size: var(--font-sm); margin-top: 2px; }
+.alf-tabs { display: flex; gap: 8px; border-bottom: var(--alf-line); margin-bottom: 16px; flex-wrap: wrap; }
+.alf-tabs button { color: var(--text-2); background: transparent; border: 0; border-bottom: 2px solid transparent; padding: 9px 12px; cursor: pointer; font: inherit; }
+.alf-tabs button[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
+.alf-reader, .alf-explanation, .alf-text-list, .alf-review, .alf-notes { padding: 18px; margin-bottom: 14px; }
+.alf-reader-tools, .alf-reader-nav { justify-content: space-between; flex-wrap: wrap; }
+.alf-tools { gap: 5px; }
+.alf-poem { display: flex; justify-content: center; align-items: center; gap: 18px; flex-wrap: wrap; text-align: center; font-family: 'Amiri', 'Traditional Arabic', serif; line-height: 2; color: var(--text); padding: 22px 6px; }
+.alf-reader-nav { border-top: var(--alf-line); padding-top: 12px; color: var(--text-2); font-size: var(--font-sm); }
+.alf-explanation h3, .alf-review h3, .alf-notes h3, .alf-text-list h3 { font-size: var(--font-xl); margin: 5px 0 10px; }
+.alf-explanation p, .alf-review p, .alf-notes p { line-height: 2; color: var(--text-2); }
+.alf-explanation h4 { margin: 18px 0 8px; font-size: var(--font-md); }
+.alf-terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+.alf-terms div, .alf-parsing { background: var(--surface-2); border: var(--alf-line); border-radius: var(--r-md); padding: 12px; }
+.alf-terms dt, .alf-parsing strong { color: var(--accent); font-weight: 700; }
+.alf-terms dd { margin: 3px 0 0; color: var(--text-2); line-height: 1.8; font-size: var(--font-sm); }
+.alf-parsing { margin-top: 12px; }
+.alf-detail-list { padding-inline-start: 25px; color: var(--text-2); line-height: 2; }
+.alf-detail-list li { padding: 5px 3px; }
+.alf-detail-list li::marker { color: var(--accent); font-weight: 700; }
+.alf-lesson-range { margin: 10px 0; padding: 12px; border-radius: var(--r-md); background: var(--accent-soft); color: var(--accent); }
+.alf-verse-picker { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.alf-verse-picker button { font: inherit; color: var(--text); background: var(--surface); border: var(--alf-line); border-radius: var(--r-sm); padding: 5px 10px; cursor: pointer; }
+.alf-verse-picker button.selected { color: var(--accent); border-color: var(--accent-border); font-weight: 700; }
+.alf-examples small { display: block; color: var(--text-2); margin-top: 3px; }
+.alf-group-poem { display: grid; gap: 6px; margin-top: 14px; }
+.alf-group-poem > strong { color: var(--accent); }
+.alf-group-poem button { display: flex; gap: 10px; padding: 10px; text-align: start; border: var(--alf-line); border-radius: var(--r-sm); background: var(--surface-2); color: var(--text); font: inherit; line-height: 1.9; cursor: pointer; }
+.alf-group-poem button > span:first-child { color: var(--accent); min-width: 25px; }
+.alf-parsing .btn { margin-top: 8px; }
+.alf-text-list button { display: flex; gap: 12px; width: 100%; padding: 10px; border-radius: var(--r-sm); line-height: 1.9; }
+.alf-options { display: grid; gap: 8px; margin: 15px 0; }
+.alf-options button { font: inherit; text-align: start; padding: 12px; border: var(--alf-line); color: var(--text); background: var(--surface-2); border-radius: var(--r-md); cursor: pointer; }
+.alf-options .correct { border-color: var(--success); background: var(--success-soft); }
+.alf-options .incorrect { border-color: var(--danger); background: var(--danger-soft); }
+.alf-review > .btn { margin-top: 12px; }
+.alf-notes textarea { display: block; margin-top: 12px; width: 100%; min-height: 160px; resize: vertical; padding: 12px; border: var(--alf-line); border-radius: var(--r-md); background: var(--surface-2); color: var(--text); font: inherit; line-height: 1.8; user-select: text; }
+.alf-source { color: var(--text-2); font-size: var(--font-xs); line-height: 1.8; }
+.alf-warning { color: var(--danger); margin-bottom: 12px; }
+.alf-page :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 850px) {
+    .alf-layout { grid-template-columns: minmax(0, 1fr); }
+    .alf-chapters { max-height: 200px; }
+    .alf-hero { flex-wrap: wrap; }
+}

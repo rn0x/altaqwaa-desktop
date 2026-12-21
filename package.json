@@ -1,6 +1,6 @@
 {
   "name": "altaqwaa",
-  "version": "4.0.1",
+  "version": "4.0.2",
   "homepage": "https://altaqwaa.i8x.net",
   "description": "Altaqwaa - Islamic Desktop Application (Electron + React)",
   "desktopName": "org.altaqwaa.Altaqwaa",
@@ -142,6 +142,7 @@
       }
     },
     "win": {
+      "artifactName": "${productName}.${version}.${ext}",
       "icon": "./resources/icons/icon.ico",
       "signAndEditExecutable": true,
       "target": [
@@ -151,6 +152,7 @@
       ]
     },
     "nsis": {
+      "artifactName": "${productName}.Setup.${version}.${ext}",
       "oneClick": false,
       "perMachine": true,
       "allowToChangeInstallationDirectory": true,

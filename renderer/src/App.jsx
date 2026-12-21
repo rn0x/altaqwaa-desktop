@@ -27,6 +27,7 @@ import TasbihPage from './pages/TasbihPage';
 import SettingsPage from './pages/SettingsPage';
 import AboutPage from './pages/AboutPage';
 import QuranCardsPage from './pages/QuranCardsPage';
+import AlfiyyaPage from './pages/AlfiyyaPage';
 
 function applyFontSettings(settings) {
     const ui = (settings && typeof settings.font_family_ui === 'string' && settings.font_family_ui)
@@ -135,6 +136,7 @@ export default function App() {
         if (path === '/tasbih') return <TasbihPage />;
         if (path === '/quran-cards' && segs[1]) return <QuranCardsPage key={segs[1]} slug={decodeURIComponent(segs[1])} />;
         if (path === '/quran-cards') return <QuranCardsPage />;
+        if (path === '/alfiyya') return <AlfiyyaPage />;
         if (path === '/settings') return <SettingsPage />;
         if (path === '/about') return <AboutPage />;
         return <Home />;
