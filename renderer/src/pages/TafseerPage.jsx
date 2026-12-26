@@ -3,6 +3,7 @@ import { BookOpenText, Search, ChevronRight, ChevronLeft, Loader2, Copy, Check }
 import * as bridge from '../lib/bridge';
 import { useToasts } from '../lib/hooks';
 import { copyText } from '../lib/clipboard';
+import { ayahText } from '../lib/ayah';
 import { navigate } from '../lib/router';
 import EmptyState from '../components/EmptyState';
 
@@ -15,7 +16,7 @@ function TafseerSurah({ surahNo, tafseer, surahs }) {
     if (!ayahs.length) return <div className="page"><EmptyState icon="search" title="لا يوجد تفسير لهذه السورة" /></div>;
 
     const copy = async (t, i) => {
-        const ok = await copyText(`${t.aya_text}\n\n${t.aya_tafseer}`);
+        const ok = await copyText(`${ayahText(t.aya_text)}\n\n${t.aya_tafseer}`);
         if (ok) { setCopied(i); setTimeout(() => setCopied(null), 1400); }
         else toast('تعذر النسخ', 'err');
     };
@@ -59,7 +60,7 @@ function TafseerSurah({ surahNo, tafseer, surahs }) {
                             {copied === i ? <Check size={13} color="var(--success)" /> : <Copy size={13} />}
                         </button>
                     </div>
-                    <p className="ayah-font" style={{ fontSize: 22, lineHeight: 2.3, userSelect: 'text' }}>{t.aya_text}</p>
+                    <p className="mushaf-font" style={{ fontSize: 22, lineHeight: 2.3, userSelect: 'text' }}>{ayahText(t.aya_text)}</p>
                     <div className="divider" style={{ margin: '14px 0' }} />
                     <p className="text-2" style={{ fontSize: 14.5, lineHeight: 2.2 }}>{t.aya_tafseer}</p>
                 </div>
