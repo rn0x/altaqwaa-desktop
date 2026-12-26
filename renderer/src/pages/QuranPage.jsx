@@ -15,7 +15,8 @@ function versesOf(surah) {
     return Object.values(holder || {}).sort((a, b) => a.id - b.id);
 }
 
-const BASMALAH = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ';
+/* Same spelling as 1:1 in quran.json, the one the mushaf font is made for */
+const BASMALAH = 'بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ';
 
 function QuranSurah({ surahNo, quran }) {
     const { settings, setSetting } = useSettings();
@@ -81,7 +82,7 @@ function QuranSurah({ surahNo, quran }) {
 
             <div className="mushaf-card fade-in">
                 {showBasmalah ? (
-                    <div className="mushaf-basmalah ayah-font">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+                    <div className="mushaf-basmalah">{BASMALAH}</div>
                 ) : null}
 
                 <div className="mushaf-text" style={{ fontSize }}>

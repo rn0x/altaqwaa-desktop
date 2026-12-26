@@ -16,6 +16,14 @@
     font-display: swap;
 }
 
+/* For the verses only: quran.json and tafseerMouaser.json are written in the KFGQPC
+   encoding, and "Quran Uthmani" lacks its alef wasla, sukun, open tanween and pause marks. */
+@font-face {
+    font-family: "KFGQPC Uthmanic Hafs";
+    src: url("../fonts/UthmanicHafs.otf") format("opentype");
+    font-display: swap;
+}
+
 @font-face {
     font-family: "Vazirmatn";
     src: url("../fonts/Vazirmatn-Regular.ttf") format("truetype");
@@ -40,6 +48,7 @@
 :root {
     --font-ui: "Vazirmatn", "Segoe UI", "Noto Kufi Arabic", "Noto Sans Arabic", "Cairo", "Tajawal", system-ui, sans-serif;
     --font-quran: "Quran Uthmani", "Amiri Quran", "Scheherazade New", "Noto Naskh Arabic", serif;
+    --font-mushaf: "KFGQPC Uthmanic Hafs", "Quran Uthmani", serif;
 
     --r-sm: 10px;
     --r-md: 14px;
@@ -732,7 +741,7 @@ mark { background: var(--gold-soft); color: var(--gold); border-radius: 4px; pad
 .mushaf-title { font-family: var(--font-quran); font-size: 38px; font-weight: 700; margin-bottom: 4px; }
 .mushaf-title-en { color: var(--muted); font-size: 13px; font-weight: 600; }
 .mushaf-basmalah {
-    font-family: var(--font-quran);
+    font-family: var(--font-mushaf);
     font-size: 1.55em;
     text-align: center;
     padding: 10px 0 22px;
@@ -740,7 +749,7 @@ mark { background: var(--gold-soft); color: var(--gold); border-radius: 4px; pad
     opacity: .92;
 }
 .mushaf-text {
-    font-family: var(--font-quran);
+    font-family: var(--font-mushaf);
     line-height: 2.6;
     text-align: justify;
     text-justify: inter-word;
@@ -749,7 +758,7 @@ mark { background: var(--gold-soft); color: var(--gold); border-radius: 4px; pad
 }
 .mushaf-ayah { color: var(--text); }
 .mushaf-aya-end-wrap { position: relative; display: inline-block; margin-inline: 5px; vertical-align: middle; }
-.mushaf-aya-end { color: var(--gold); font-size: .82em; line-height: 1; }
+.mushaf-aya-end { font-family: var(--font-quran); color: var(--gold); font-size: .82em; line-height: 1; }
 .mushaf-aya-num {
     position: absolute; inset: 0;
     display: grid; place-items: center;
@@ -1110,6 +1119,7 @@ mark { background: var(--gold-soft); color: var(--gold); border-radius: 4px; pad
 .icon-bg { background: var(--surface-2); }
 
 .ayah-font { font-family: var(--font-quran); }
+.mushaf-font { font-family: var(--font-mushaf); }
 
 /* ---------------- quran cards page ---------------- */
 

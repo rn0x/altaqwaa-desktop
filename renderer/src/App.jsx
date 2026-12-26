@@ -37,6 +37,9 @@ function applyFontSettings(settings) {
         : 'Quran Uthmani';
     document.documentElement.style.setProperty('--font-ui', `"${ui}", system-ui, sans-serif`);
     document.documentElement.style.setProperty('--font-quran', `"${content}", serif`);
+    document.documentElement.style.setProperty('--font-mushaf', content === 'Quran Uthmani'
+        ? '"KFGQPC Uthmanic Hafs", "Quran Uthmani", serif'
+        : `"${content}", serif`);
 }
 
 function applyTheme(settings) {
